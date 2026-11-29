@@ -15693,5 +15693,527 @@
       "car_bench": 11,
       "local": 87
     }
+  },
+  {
+    "date": "2026-11-29",
+    "candidates": 356,
+    "added": [
+      {
+        "id": "p4789",
+        "text": "子供3人家族におすすめの車は何ですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4790",
+        "text": "ミニバンを買った後に後悔するのはなぜですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4791",
+        "text": "男向けのコンパクトカーでかっこいい車はありますか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4792",
+        "text": "日産のコンパクトミニバンは何ですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4793",
+        "text": "私におすすめなミニバンを教えていただけませんか？来年の5 ...",
+        "source": "chiebukuro",
+        "demand": 9.9,
+        "volume": 0
+      },
+      {
+        "id": "p4794",
+        "text": "ファミリーカーとは何ですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4795",
+        "text": "ハイブリッド車を買えて後悔するのはなぜですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4796",
+        "text": "ハイブリッド車なのに燃費が悪くなるのはなぜですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4797",
+        "text": "10年間乗るならハイブリッド車とガソリン車、どちらがお得ですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4798",
+        "text": "ハイブリッド自動車の実燃費が思ったほど向上しない原因は何 ...",
+        "source": "chiebukuro",
+        "demand": 9.9,
+        "volume": 0
+      },
+      {
+        "id": "p4799",
+        "text": "軽自動車を買うなら、どれが良いのでしょうか？皆さん、夢や...",
+        "source": "chiebukuro",
+        "demand": 9.9,
+        "volume": 0
+      },
+      {
+        "id": "p4800",
+        "text": "リセールバリューの良いものは何ですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4801",
+        "text": "リセールバリューの高いスポーツカーの外車は何ですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4802",
+        "text": "買って後悔しない車は何ですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4803",
+        "text": "中古の車の納車が遅い場合、どうすればいいですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4804",
+        "text": "2026年に納車に良い日はいつですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4805",
+        "text": "250万円の車を10年ローンで買うと、金利はどのくらいになりますか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4806",
+        "text": "ローン 一括返済 どっちが得？",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4807",
+        "text": "残クレ 何年が多い？",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4808",
+        "text": "残クレ？を繰り返して車を購入していたら、ずっと支払いって ...",
+        "source": "chiebukuro",
+        "demand": 9.9,
+        "volume": 0
+      },
+      {
+        "id": "p4809",
+        "text": "中古車を選ぶ時に注意すべき点は何ですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4810",
+        "text": "中古車を購入する時、支払いはいつするのが一般的ですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4811",
+        "text": "車検費用を安く済ませる方法は?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4812",
+        "text": "車検に最低でもかかる金額はいくらですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4813",
+        "text": "ステップワゴン、セレナの比較について。当初はアルファードを ...",
+        "source": "chiebukuro",
+        "demand": 9.9,
+        "volume": 0
+      },
+      {
+        "id": "p4814",
+        "text": "セレナの最高級グレードは何ですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4815",
+        "text": "セレナはなぜ不評なのですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4816",
+        "text": "ノアとステップワゴンの違いは何ですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4817",
+        "text": "トヨタのノア／ヴォクシーと日産のセレナだったら、どっちの ...",
+        "source": "chiebukuro",
+        "demand": 9.9,
+        "volume": 0
+      },
+      {
+        "id": "p4818",
+        "text": "ミニバンの購入を検討しており、ノア・ヴォクシー ...",
+        "source": "chiebukuro",
+        "demand": 9.9,
+        "volume": 0
+      },
+      {
+        "id": "p4819",
+        "text": "アルファードってそんなに良いミニバンなんでしょうか ...",
+        "source": "chiebukuro",
+        "demand": 9.9,
+        "volume": 0
+      },
+      {
+        "id": "p4820",
+        "text": "ハリアーはガソリン車とハイブリッド車、どちらが良いですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4821",
+        "text": "新型ハリアー、ハイブリッドかガソリンどれがいいのでしょ ...",
+        "source": "chiebukuro",
+        "demand": 9.9,
+        "volume": 0
+      },
+      {
+        "id": "p4822",
+        "text": "ハリアーってダサくないですか？なぜあんなのに人気なので ...",
+        "source": "chiebukuro",
+        "demand": 9.9,
+        "volume": 0
+      },
+      {
+        "id": "p4823",
+        "text": "トヨタは、どうして最近の一部改良（マイナーチェンジ）で",
+        "source": "chiebukuro",
+        "demand": 9.9,
+        "volume": 0
+      },
+      {
+        "id": "p4824",
+        "text": "シエンタとフリードの室内空間はどのくらい違いますか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4825",
+        "text": "トヨタ シエンタの弱点は?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4826",
+        "text": "シエンタのリセールバリューはどのくらいですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4827",
+        "text": "フリードのクロスターのリセール率はどのくらいですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4828",
+        "text": "クラウンのモデルチェンジはいつですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4829",
+        "text": "クラウンの70周年記念モデルはありますか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4830",
+        "text": "トヨタ カローラツーリングは2027年にフルモデルチェンジされますか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4831",
+        "text": "トヨタは2026年に新車を発売予定ですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4832",
+        "text": "トヨタクラウンの、マイナーチェンジとフルモデルチェンジの時期 ...",
+        "source": "chiebukuro",
+        "demand": 9.9,
+        "volume": 0
+      },
+      {
+        "id": "p4833",
+        "text": "15クラウン前期と後期の違いは何ですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4834",
+        "text": "新型クラウンセダンの内装はどんな感じですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4835",
+        "text": "コンフォートとクラウン コンフォートの違いは何ですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4836",
+        "text": "クラウンロイヤルが安い理由は何ですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4837",
+        "text": "ハイブリッド車の燃費が最も良い車種は?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4838",
+        "text": "ランドクルーザー300の重量はどのくらいですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4839",
+        "text": "ランドクルーザーにハイブリッドは搭載されていますか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4840",
+        "text": "ランクル250はガソリンで十分ですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4841",
+        "text": "たとえばランクルでディーゼルとハイブリッドの比較では ...",
+        "source": "chiebukuro",
+        "demand": 9.9,
+        "volume": 0
+      },
+      {
+        "id": "p4842",
+        "text": "ランクル300HEVが当選しました。100人に一人くらいの ...",
+        "source": "chiebukuro",
+        "demand": 9.9,
+        "volume": 0
+      },
+      {
+        "id": "p4843",
+        "text": "トヨタで一番高級な車は何ですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4844",
+        "text": "トヨタ ハイメディックの価格はいくらですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4845",
+        "text": "ハイランダーとランクルの違いは何ですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4846",
+        "text": "どうしてイノーバ・4ランナー・シエナ・ハイランダーは日本 ...",
+        "source": "chiebukuro",
+        "demand": 9.9,
+        "volume": 0
+      },
+      {
+        "id": "p4847",
+        "text": "4WDの必要性よく雪道には四駆なんて聞きますが",
+        "source": "chiebukuro",
+        "demand": 9.9,
+        "volume": 0
+      },
+      {
+        "id": "p4848",
+        "text": "雪道に強い4WD・コンパクトカーを探しています。車通勤し ...",
+        "source": "chiebukuro",
+        "demand": 9.9,
+        "volume": 0
+      },
+      {
+        "id": "p4849",
+        "text": "サマータイヤ 何度まで？",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4850",
+        "text": "7年落ちのスタッドレスタイヤは、まだ使えますか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4851",
+        "text": "スタッドレスタイヤは雪が降らない場所ででも走れますか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4852",
+        "text": "年に2回ほど遭遇する雪のために、スタッドレスタイヤを用意 ...",
+        "source": "chiebukuro",
+        "demand": 9.9,
+        "volume": 0
+      },
+      {
+        "id": "p4853",
+        "text": "車で長距離運転して帰省している方、アドバイス頂けない ...",
+        "source": "chiebukuro",
+        "demand": 9.9,
+        "volume": 0
+      },
+      {
+        "id": "p4854",
+        "text": "母子のみで車で帰省。初めての試みです。距離300キロ ...",
+        "source": "chiebukuro",
+        "demand": 9.9,
+        "volume": 0
+      },
+      {
+        "id": "p4855",
+        "text": "シエンタの寒冷地仕様はいらないですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4856",
+        "text": "車を暖気しないとどうなる?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4857",
+        "text": "寒冷地仕様の車を見分ける方法は?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p4858",
+        "text": "もし寒冷地仕様車になってない車で冬の北海道に行くと ...",
+        "source": "chiebukuro",
+        "demand": 9.9,
+        "volume": 0
+      },
+      {
+        "id": "p4859",
+        "text": "車を乗り換え予定です。寒冷地仕様はつけたほうがいいでしょ ...",
+        "source": "chiebukuro",
+        "demand": 9.9,
+        "volume": 0
+      }
+    ],
+    "promoted": [],
+    "surged": [],
+    "demoted": [],
+    "tiers": {
+      "strategic": 31,
+      "core": 63,
+      "longtail": 4315,
+      "car": 320,
+      "car_bench": 11,
+      "local": 87
+    },
+    "tiers_before": {
+      "strategic": 31,
+      "core": 63,
+      "longtail": 4244,
+      "car": 320,
+      "car_bench": 11,
+      "local": 87
+    }
   }
 ]
