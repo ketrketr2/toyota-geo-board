@@ -2,7 +2,7 @@
 # tier: core=日次 / strategic=週次 / longtail=月次 / retired=停止
 version: 3
 updated_at: '2026-11-29'
-next_seq: 4860
+next_seq: 4896
 prompts:
 - id: p001
   text: ミニバンのおすすめを教えてください。2歳の子供がいて、もう1人産まれる予定です。今はプリウスですが、チャイルドシートの乗せ下ろしがきつく、2人乗せると狭く感じます。予算は400万円までです。
@@ -12885,7 +12885,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 12
+  ugc_hits: 13
   growth: 1.0
   keyword: null
   demand_history:
@@ -13763,10 +13763,10 @@ prompts:
   tier: longtail
   added_on: '2026-08-30'
   tier_since: '2026-08-30'
-  demand: 49.6
+  demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 5
+  ugc_hits: 6
   growth: 1.0
   keyword: null
   demand_history:
@@ -13793,7 +13793,7 @@ prompts:
   - - '2026-11-22'
     - 39.7
   - - '2026-11-29'
-    - 49.6
+    - 59.5
 - id: p1375
   text: クラウンスポーツは具体的に何が違うのでしょうか。
   category: purchase
@@ -14086,7 +14086,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 17
+  ugc_hits: 19
   growth: 1.0
   keyword: null
   demand_history:
@@ -14179,10 +14179,10 @@ prompts:
   tier: longtail
   added_on: '2026-08-30'
   tier_since: '2026-08-30'
-  demand: 29.8
+  demand: 39.7
   volume: 0
   fanout_hits: 0
-  ugc_hits: 3
+  ugc_hits: 4
   growth: 1.0
   keyword: null
   demand_history:
@@ -14209,7 +14209,7 @@ prompts:
   - - '2026-11-22'
     - 19.8
   - - '2026-11-29'
-    - 29.8
+    - 39.7
 - id: p1388
   text: ヤリスクロスGRスポーツかZどちらを購入しようか迷ってい ...
   category: purchase
@@ -14318,7 +14318,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 7
+  ugc_hits: 8
   growth: 1.0
   keyword: null
   demand_history:
@@ -14358,7 +14358,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 9
+  ugc_hits: 10
   growth: 1.0
   keyword: null
   demand_history:
@@ -20135,7 +20135,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 18
+  ugc_hits: 19
   growth: 1.0
   keyword: null
   demand_history:
@@ -20527,7 +20527,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 15
+  ugc_hits: 16
   growth: 1.0
   keyword: null
   demand_history:
@@ -20919,7 +20919,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 15
+  ugc_hits: 16
   growth: 1.0
   keyword: null
   demand_history:
@@ -25719,7 +25719,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 18
+  ugc_hits: 19
   growth: 1.0
   keyword: null
   demand_history:
@@ -26111,7 +26111,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 14
+  ugc_hits: 15
   growth: 1.0
   keyword: null
   demand_history:
@@ -26551,7 +26551,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 19
+  ugc_hits: 20
   growth: 1.0
   keyword: null
   demand_history:
@@ -26943,7 +26943,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 12
+  ugc_hits: 13
   growth: 1.0
   keyword: null
   demand_history:
@@ -27284,10 +27284,10 @@ prompts:
   tier: longtail
   added_on: '2026-08-03'
   tier_since: '2026-08-03'
-  demand: 39.7
+  demand: 49.6
   volume: 0
   fanout_hits: 0
-  ugc_hits: 4
+  ugc_hits: 5
   growth: 1.0
   keyword: null
   demand_history:
@@ -27314,7 +27314,7 @@ prompts:
   - - '2026-11-22'
     - 29.8
   - - '2026-11-29'
-    - 39.7
+    - 49.6
 - id: p1720
   text: ちょっとピンクな状態の豚肉を食べてしまいました
   category: purchase
@@ -34790,10 +34790,10 @@ prompts:
   tier: longtail
   added_on: '2026-09-20'
   tier_since: '2026-09-20'
-  demand: 29.8
+  demand: 39.7
   volume: 0
   fanout_hits: 0
-  ugc_hits: 3
+  ugc_hits: 4
   growth: 1.0
   keyword: null
   demand_history:
@@ -34818,7 +34818,7 @@ prompts:
   - - '2026-11-22'
     - 29.8
   - - '2026-11-29'
-    - 29.8
+    - 39.7
 - id: p1927
   text: 国産コンパクトSUVで最高傑作の車種はなんだと思いますか ...
   category: purchase
@@ -35394,10 +35394,10 @@ prompts:
   tier: longtail
   added_on: '2026-09-20'
   tier_since: '2026-09-20'
-  demand: 39.7
+  demand: 49.6
   volume: 0
   fanout_hits: 0
-  ugc_hits: 4
+  ugc_hits: 5
   growth: 1.0
   keyword: null
   demand_history:
@@ -35422,7 +35422,7 @@ prompts:
   - - '2026-11-22'
     - 39.7
   - - '2026-11-29'
-    - 39.7
+    - 49.6
 - id: p1946
   text: 現在の自動ブレーキの性能についての質問です。どのくらいの ...
   category: safety
@@ -35577,7 +35577,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 7
+  ugc_hits: 8
   growth: 1.0
   keyword: null
   demand_history:
@@ -36511,7 +36511,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 11
+  ugc_hits: 12
   growth: 1.0
   keyword: null
   demand_history:
@@ -36549,7 +36549,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 6
+  ugc_hits: 7
   growth: 1.0
   keyword: null
   demand_history:
@@ -36654,10 +36654,10 @@ prompts:
   tier: longtail
   added_on: '2026-09-20'
   tier_since: '2026-09-20'
-  demand: 49.6
+  demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 5
+  ugc_hits: 6
   growth: 1.0
   keyword: null
   demand_history:
@@ -36682,7 +36682,7 @@ prompts:
   - - '2026-11-22'
     - 39.7
   - - '2026-11-29'
-    - 49.6
+    - 59.5
 - id: p1989
   text: アウトランダーphevってもう少し評価されてもよくない ...
   category: eco
@@ -36927,7 +36927,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 8
+  ugc_hits: 9
   growth: 1.0
   keyword: null
   demand_history:
@@ -36978,10 +36978,10 @@ prompts:
   tier: longtail
   added_on: '2026-09-20'
   tier_since: '2026-09-20'
-  demand: 19.8
+  demand: 29.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 2
+  ugc_hits: 3
   growth: 1.0
   keyword: null
   demand_history:
@@ -37006,7 +37006,7 @@ prompts:
   - - '2026-11-22'
     - 19.8
   - - '2026-11-29'
-    - 19.8
+    - 29.8
 - id: p200
   text: 電気自動車を買って、後悔したことはありますか？
   category: eco
@@ -37019,7 +37019,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 17
+  ugc_hits: 18
   growth: 1.0
   keyword: null
   demand_history:
@@ -37091,7 +37091,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 10
+  ugc_hits: 11
   growth: 1.0
   keyword: null
   demand_history:
@@ -37129,7 +37129,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 10
+  ugc_hits: 11
   growth: 1.0
   keyword: null
   demand_history:
@@ -37351,7 +37351,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 17
+  ugc_hits: 18
   growth: 1.0
   keyword: null
   demand_history:
@@ -37639,7 +37639,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 17
+  ugc_hits: 18
   growth: 1.0
   keyword: null
   demand_history:
@@ -38024,10 +38024,10 @@ prompts:
   tier: longtail
   added_on: '2026-09-20'
   tier_since: '2026-09-20'
-  demand: 29.8
+  demand: 39.7
   volume: 0
   fanout_hits: 0
-  ugc_hits: 3
+  ugc_hits: 4
   growth: 1.0
   keyword: null
   demand_history:
@@ -38052,7 +38052,7 @@ prompts:
   - - '2026-11-22'
     - 19.8
   - - '2026-11-29'
-    - 29.8
+    - 39.7
 - id: p2032
   text: なぜBRZを買って後悔したのですか？
   category: purchase
@@ -38275,7 +38275,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 12
+  ugc_hits: 13
   growth: 1.0
   keyword: null
   demand_history:
@@ -38828,10 +38828,10 @@ prompts:
   tier: longtail
   added_on: '2026-09-27'
   tier_since: '2026-09-27'
-  demand: 19.8
+  demand: 29.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 2
+  ugc_hits: 3
   growth: 1.0
   keyword: null
   demand_history:
@@ -38854,7 +38854,7 @@ prompts:
   - - '2026-11-22'
     - 19.8
   - - '2026-11-29'
-    - 19.8
+    - 29.8
 - id: p2057
   text: 4人家族でもコンパクトカー乗られてる方いま ...
   category: purchase
@@ -39235,7 +39235,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 10
+  ugc_hits: 11
   growth: 1.0
   keyword: null
   demand_history:
@@ -39632,10 +39632,10 @@ prompts:
   tier: longtail
   added_on: '2026-09-27'
   tier_since: '2026-09-27'
-  demand: 49.6
+  demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 5
+  ugc_hits: 6
   growth: 1.0
   keyword: null
   demand_history:
@@ -39658,7 +39658,7 @@ prompts:
   - - '2026-11-22'
     - 49.6
   - - '2026-11-29'
-    - 49.6
+    - 59.5
 - id: p2083
   text: 雪道に強い安い車は？
   category: cost
@@ -46745,7 +46745,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 15
+  ugc_hits: 16
   growth: 1.0
   keyword: null
   demand_history:
@@ -48919,7 +48919,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 19
+  ugc_hits: 20
   growth: 1.0
   keyword: null
   demand_history:
@@ -49227,7 +49227,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 9
+  ugc_hits: 10
   growth: 1.0
   keyword: null
   demand_history:
@@ -49879,7 +49879,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 12
+  ugc_hits: 13
   growth: 1.0
   keyword: null
   demand_history:
@@ -50223,7 +50223,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 19
+  ugc_hits: 20
   growth: 1.0
   keyword: null
   demand_history:
@@ -51739,7 +51739,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 19
+  ugc_hits: 20
   growth: 1.0
   keyword: null
   demand_history:
@@ -52065,7 +52065,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 7
+  ugc_hits: 8
   growth: 1.0
   keyword: null
   demand_history:
@@ -52150,10 +52150,10 @@ prompts:
   tier: longtail
   added_on: '2026-10-04'
   tier_since: '2026-10-04'
-  demand: 19.8
+  demand: 29.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 2
+  ugc_hits: 3
   growth: 1.0
   keyword: null
   demand_history:
@@ -52174,7 +52174,7 @@ prompts:
   - - '2026-11-22'
     - 9.9
   - - '2026-11-29'
-    - 19.8
+    - 29.8
 - id: p2474
   text: カローラクロスGRスポーツについて質問です。 長距離運転が ...
   category: purchase
@@ -52234,10 +52234,10 @@ prompts:
   tier: longtail
   added_on: '2026-10-04'
   tier_since: '2026-10-04'
-  demand: 39.7
+  demand: 49.6
   volume: 0
   fanout_hits: 0
-  ugc_hits: 4
+  ugc_hits: 5
   growth: 1.0
   keyword: null
   demand_history:
@@ -52258,7 +52258,7 @@ prompts:
   - - '2026-11-22'
     - 29.8
   - - '2026-11-29'
-    - 39.7
+    - 49.6
 - id: p2477
   text: GR86の年次改良は2026年ですか？
   category: purchase
@@ -52337,7 +52337,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 18
+  ugc_hits: 19
   growth: 1.0
   keyword: null
   demand_history:
@@ -55363,7 +55363,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 17
+  ugc_hits: 18
   growth: 1.0
   keyword: null
   demand_history:
@@ -56667,7 +56667,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 15
+  ugc_hits: 16
   growth: 1.0
   keyword: null
   demand_history:
@@ -57078,10 +57078,10 @@ prompts:
   tier: longtail
   added_on: '2026-10-04'
   tier_since: '2026-10-04'
-  demand: 49.6
+  demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 5
+  ugc_hits: 6
   growth: 1.0
   keyword: null
   demand_history:
@@ -57102,7 +57102,7 @@ prompts:
   - - '2026-11-22'
     - 49.6
   - - '2026-11-29'
-    - 49.6
+    - 59.5
 - id: p2634
   text: クラウン・クロスオーバーの存在意義てあるのですか ...
   category: purchase
@@ -57957,7 +57957,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 7
+  ugc_hits: 8
   growth: 1.0
   keyword: null
   demand_history:
@@ -58885,7 +58885,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 21
+  ugc_hits: 22
   growth: 1.0
   keyword: null
   demand_history:
@@ -59197,7 +59197,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 21
+  ugc_hits: 22
   growth: 1.0
   keyword: null
   demand_history:
@@ -59477,7 +59477,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 19
+  ugc_hits: 20
   growth: 1.0
   keyword: null
   demand_history:
@@ -59757,7 +59757,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 20
+  ugc_hits: 21
   growth: 1.0
   keyword: null
   demand_history:
@@ -63957,7 +63957,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 19
+  ugc_hits: 20
   growth: 1.0
   keyword: null
   demand_history:
@@ -64925,7 +64925,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 19
+  ugc_hits: 20
   growth: 1.0
   keyword: null
   demand_history:
@@ -65157,7 +65157,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 17
+  ugc_hits: 18
   growth: 1.0
   keyword: null
   demand_history:
@@ -65373,7 +65373,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 11
+  ugc_hits: 12
   growth: 1.0
   keyword: null
   demand_history:
@@ -67461,7 +67461,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 7
+  ugc_hits: 8
   growth: 1.0
   keyword: null
   demand_history:
@@ -69607,7 +69607,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 14
+  ugc_hits: 15
   growth: 1.0
   keyword: null
   demand_history:
@@ -69891,7 +69891,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 20
+  ugc_hits: 21
   growth: 1.0
   keyword: null
   demand_history:
@@ -70175,7 +70175,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 18
+  ugc_hits: 19
   growth: 1.0
   keyword: null
   demand_history:
@@ -70473,7 +70473,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 13
+  ugc_hits: 14
   growth: 1.0
   keyword: null
   demand_history:
@@ -70999,7 +70999,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 17
+  ugc_hits: 18
   growth: 1.0
   keyword: null
   demand_history:
@@ -71834,10 +71834,10 @@ prompts:
   tier: longtail
   added_on: '2026-10-18'
   tier_since: '2026-10-18'
-  demand: 39.7
+  demand: 49.6
   volume: 0
   fanout_hits: 0
-  ugc_hits: 4
+  ugc_hits: 5
   growth: 1.0
   keyword: null
   demand_history:
@@ -71854,7 +71854,7 @@ prompts:
   - - '2026-11-22'
     - 29.8
   - - '2026-11-29'
-    - 39.7
+    - 49.6
 - id: p3173
   text: ハリアーのハイブリッドかガソリンで迷ってます。。毎日通勤 ...
   category: eco
@@ -72541,7 +72541,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 17
+  ugc_hits: 18
   growth: 1.0
   keyword: null
   demand_history:
@@ -72783,7 +72783,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 17
+  ugc_hits: 18
   growth: 1.0
   keyword: null
   demand_history:
@@ -73123,7 +73123,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 17
+  ugc_hits: 18
   growth: 1.0
   keyword: null
   demand_history:
@@ -75925,7 +75925,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 22
+  ugc_hits: 24
   growth: 1.0
   keyword: null
   demand_history:
@@ -76223,7 +76223,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 19
+  ugc_hits: 20
   growth: 1.0
   keyword: null
   demand_history:
@@ -76451,7 +76451,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 19
+  ugc_hits: 20
   growth: 1.0
   keyword: null
   demand_history:
@@ -76749,7 +76749,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 18
+  ugc_hits: 19
   growth: 1.0
   keyword: null
   demand_history:
@@ -77021,7 +77021,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 7
+  ugc_hits: 8
   growth: 1.0
   keyword: null
   demand_history:
@@ -77305,7 +77305,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 16
+  ugc_hits: 18
   growth: 1.0
   keyword: null
   demand_history:
@@ -77718,10 +77718,10 @@ prompts:
   tier: longtail
   added_on: '2026-10-25'
   tier_since: '2026-10-25'
-  demand: 19.8
+  demand: 29.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 2
+  ugc_hits: 3
   growth: 1.0
   keyword: null
   demand_history:
@@ -77736,7 +77736,7 @@ prompts:
   - - '2026-11-22'
     - 19.8
   - - '2026-11-29'
-    - 19.8
+    - 29.8
 - id: p3399
   text: おすすめの車種を教えてください。・コンパクトカー（軽 ...
   category: purchase
@@ -87078,10 +87078,10 @@ prompts:
   tier: longtail
   added_on: '2026-11-01'
   tier_since: '2026-11-01'
-  demand: 29.8
+  demand: 39.7
   volume: 0
   fanout_hits: 0
-  ugc_hits: 3
+  ugc_hits: 4
   growth: 1.0
   keyword: null
   demand_history:
@@ -87094,7 +87094,7 @@ prompts:
   - - '2026-11-22'
     - 19.8
   - - '2026-11-29'
-    - 29.8
+    - 39.7
 - id: p3771
   text: 千葉県北東地域の田舎に住んでいる者ですが、スタッドレス ...
   category: purchase
@@ -87104,10 +87104,10 @@ prompts:
   tier: longtail
   added_on: '2026-11-01'
   tier_since: '2026-11-01'
-  demand: 29.8
+  demand: 39.7
   volume: 0
   fanout_hits: 0
-  ugc_hits: 3
+  ugc_hits: 4
   growth: 1.0
   keyword: null
   demand_history:
@@ -87120,7 +87120,7 @@ prompts:
   - - '2026-11-22'
     - 19.8
   - - '2026-11-29'
-    - 29.8
+    - 39.7
 - id: p3772
   text: 関西圏の方に質問です。冬季もスタッドレスタイヤにしない方 ...
   category: purchase
@@ -87130,10 +87130,10 @@ prompts:
   tier: longtail
   added_on: '2026-11-01'
   tier_since: '2026-11-01'
-  demand: 29.8
+  demand: 39.7
   volume: 0
   fanout_hits: 0
-  ugc_hits: 3
+  ugc_hits: 4
   growth: 1.0
   keyword: null
   demand_history:
@@ -87146,7 +87146,7 @@ prompts:
   - - '2026-11-22'
     - 19.8
   - - '2026-11-29'
-    - 29.8
+    - 39.7
 - id: p3773
   text: 東京圏でスタッドレスタイヤは必要ですか？以下の条件で車に ...
   category: purchase
@@ -87156,10 +87156,10 @@ prompts:
   tier: longtail
   added_on: '2026-11-01'
   tier_since: '2026-11-01'
-  demand: 29.8
+  demand: 39.7
   volume: 0
   fanout_hits: 0
-  ugc_hits: 3
+  ugc_hits: 4
   growth: 1.0
   keyword: null
   demand_history:
@@ -87172,7 +87172,7 @@ prompts:
   - - '2026-11-22'
     - 19.8
   - - '2026-11-29'
-    - 29.8
+    - 39.7
 - id: p3774
   text: スタッドレスタイヤが必要な地域に引っ越したので ...
   category: purchase
@@ -87537,7 +87537,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 18
+  ugc_hits: 19
   growth: 1.0
   keyword: null
   demand_history:
@@ -87787,7 +87787,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 16
+  ugc_hits: 17
   growth: 1.0
   keyword: null
   demand_history:
@@ -88087,7 +88087,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 18
+  ugc_hits: 19
   growth: 1.0
   keyword: null
   demand_history:
@@ -88357,7 +88357,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 17
+  ugc_hits: 18
   growth: 1.0
   keyword: null
   demand_history:
@@ -98784,10 +98784,10 @@ prompts:
   tier: longtail
   added_on: '2026-11-15'
   tier_since: '2026-11-15'
-  demand: 29.8
+  demand: 39.7
   volume: 0
   fanout_hits: 0
-  ugc_hits: 3
+  ugc_hits: 4
   growth: 1.0
   keyword: null
   demand_history:
@@ -98796,7 +98796,7 @@ prompts:
   - - '2026-11-22'
     - 19.8
   - - '2026-11-29'
-    - 29.8
+    - 39.7
 - id: p4239
   text: 残価率が高い車は何ですか?
   category: cost
@@ -101731,7 +101731,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 19
+  ugc_hits: 20
   growth: 1.0
   keyword: null
   demand_history:
@@ -101967,7 +101967,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 17
+  ugc_hits: 18
   growth: 1.0
   keyword: null
   demand_history:
@@ -102052,10 +102052,10 @@ prompts:
   tier: longtail
   added_on: '2026-11-15'
   tier_since: '2026-11-15'
-  demand: 29.8
+  demand: 39.7
   volume: 0
   fanout_hits: 0
-  ugc_hits: 3
+  ugc_hits: 4
   growth: 1.0
   keyword: null
   demand_history:
@@ -102064,7 +102064,7 @@ prompts:
   - - '2026-11-22'
     - 19.8
   - - '2026-11-29'
-    - 29.8
+    - 39.7
 - id: p4384
   text: シエンタは2026年に改良されますか?
   category: purchase
@@ -104383,7 +104383,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 20
+  ugc_hits: 21
   growth: 1.0
   keyword: null
   demand_history:
@@ -104631,7 +104631,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 20
+  ugc_hits: 21
   growth: 1.0
   keyword: null
   demand_history:
@@ -104861,7 +104861,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 20
+  ugc_hits: 21
   growth: 1.0
   keyword: null
   demand_history:
@@ -107500,17 +107500,17 @@ prompts:
   tier: longtail
   added_on: '2026-11-22'
   tier_since: '2026-11-22'
-  demand: 29.8
+  demand: 39.7
   volume: 0
   fanout_hits: 0
-  ugc_hits: 3
+  ugc_hits: 4
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-22'
     - 19.8
   - - '2026-11-29'
-    - 29.8
+    - 39.7
 - id: p4633
   text: 台数的な人気は高いのに中古は破格な車も
   category: purchase
@@ -107520,17 +107520,17 @@ prompts:
   tier: longtail
   added_on: '2026-11-22'
   tier_since: '2026-11-22'
-  demand: 29.8
+  demand: 39.7
   volume: 0
   fanout_hits: 0
-  ugc_hits: 3
+  ugc_hits: 4
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-22'
     - 19.8
   - - '2026-11-29'
-    - 29.8
+    - 39.7
 - id: p4634
   text: リセールバリューの高い車を新車で購入し、1年で乗り換えを ...
   category: purchase
@@ -107540,17 +107540,17 @@ prompts:
   tier: longtail
   added_on: '2026-11-22'
   tier_since: '2026-11-22'
-  demand: 29.8
+  demand: 39.7
   volume: 0
   fanout_hits: 0
-  ugc_hits: 3
+  ugc_hits: 4
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-22'
     - 19.8
   - - '2026-11-29'
-    - 29.8
+    - 39.7
 - id: p4635
   text: 一番安い車は何万円ですか?
   category: cost
@@ -107624,17 +107624,17 @@ prompts:
   tier: longtail
   added_on: '2026-11-22'
   tier_since: '2026-11-22'
-  demand: 29.8
+  demand: 39.7
   volume: 0
   fanout_hits: 0
-  ugc_hits: 3
+  ugc_hits: 4
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-22'
     - 19.8
   - - '2026-11-29'
-    - 29.8
+    - 39.7
 - id: p464
   text: 「自動ブレーキ 性能 メーカー比較」という観点で、いちばん安心して乗れる国産ブランドはどこですか。
   category: safety
@@ -107660,17 +107660,17 @@ prompts:
   tier: longtail
   added_on: '2026-11-22'
   tier_since: '2026-11-22'
-  demand: 29.8
+  demand: 39.7
   volume: 0
   fanout_hits: 0
-  ugc_hits: 3
+  ugc_hits: 4
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-22'
     - 19.8
   - - '2026-11-29'
-    - 29.8
+    - 39.7
 - id: p4641
   text: トヨタの残価設定型ローンは5年後にどうなる?
   category: cost
@@ -107848,17 +107848,17 @@ prompts:
   tier: longtail
   added_on: '2026-11-22'
   tier_since: '2026-11-22'
-  demand: 19.8
+  demand: 29.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 2
+  ugc_hits: 3
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-22'
     - 19.8
   - - '2026-11-29'
-    - 19.8
+    - 29.8
 - id: p4651
   text: 車中泊におすすめの軽バンは何ですか?
   category: purchase
@@ -109201,17 +109201,17 @@ prompts:
   tier: longtail
   added_on: '2026-11-22'
   tier_since: '2026-11-22'
-  demand: 29.8
+  demand: 39.7
   volume: 0
   fanout_hits: 0
-  ugc_hits: 3
+  ugc_hits: 4
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-22'
     - 19.8
   - - '2026-11-29'
-    - 29.8
+    - 39.7
 - id: p4724
   text: 中型サイズのSUV(4WD)で、悪路走破性能が高い(特に雪道...
   category: model
@@ -109462,17 +109462,17 @@ prompts:
   tier: longtail
   added_on: '2026-11-22'
   tier_since: '2026-11-22'
-  demand: 29.8
+  demand: 39.7
   volume: 0
   fanout_hits: 0
-  ugc_hits: 3
+  ugc_hits: 4
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-22'
     - 19.8
   - - '2026-11-29'
-    - 29.8
+    - 39.7
 - id: p4737
   text: 寒冷地仕様は必要ですか？先日、新型ノアを契約しました ...
   category: purchase
@@ -109522,17 +109522,17 @@ prompts:
   tier: longtail
   added_on: '2026-11-22'
   tier_since: '2026-11-22'
-  demand: 29.8
+  demand: 39.7
   volume: 0
   fanout_hits: 0
-  ugc_hits: 3
+  ugc_hits: 4
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-22'
     - 19.8
   - - '2026-11-29'
-    - 29.8
+    - 39.7
 - id: p474
   text: 「PHEV ハイブリッド 違い」について、国産メーカーではどこが有利か教えてください。
   category: eco
@@ -109578,17 +109578,17 @@ prompts:
   tier: longtail
   added_on: '2026-11-22'
   tier_since: '2026-11-22'
-  demand: 29.8
+  demand: 39.7
   volume: 0
   fanout_hits: 0
-  ugc_hits: 3
+  ugc_hits: 4
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-22'
     - 19.8
   - - '2026-11-29'
-    - 29.8
+    - 39.7
 - id: p4742
   text: 不人気なミニバンは何がありますか?
   category: purchase
@@ -110342,17 +110342,17 @@ prompts:
   tier: longtail
   added_on: '2026-11-22'
   tier_since: '2026-11-22'
-  demand: 19.8
+  demand: 29.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 2
+  ugc_hits: 3
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-22'
     - 9.9
   - - '2026-11-29'
-    - 19.8
+    - 29.8
 - id: p4784
   text: スタッドレスタイヤを購入した方が良いか？について質問です ...
   category: purchase
@@ -110434,17 +110434,17 @@ prompts:
   tier: longtail
   added_on: '2026-11-22'
   tier_since: '2026-11-22'
-  demand: 19.8
+  demand: 29.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 2
+  ugc_hits: 3
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-22'
     - 9.9
   - - '2026-11-29'
-    - 19.8
+    - 29.8
 - id: p4789
   text: 子供3人家族におすすめの車は何ですか?
   category: purchase
@@ -110534,15 +110534,15 @@ prompts:
   tier: longtail
   added_on: '2026-11-29'
   tier_since: '2026-11-29'
-  demand: 9.9
+  demand: 19.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 1
+  ugc_hits: 2
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-29'
-    - 9.9
+    - 19.8
 - id: p4794
   text: ファミリーカーとは何ですか?
   category: purchase
@@ -110918,15 +110918,15 @@ prompts:
   tier: longtail
   added_on: '2026-11-29'
   tier_since: '2026-11-29'
-  demand: 9.9
+  demand: 19.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 1
+  ugc_hits: 2
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-29'
-    - 9.9
+    - 19.8
 - id: p4814
   text: セレナの最高級グレードは何ですか?
   category: model
@@ -110984,15 +110984,15 @@ prompts:
   tier: longtail
   added_on: '2026-11-29'
   tier_since: '2026-11-29'
-  demand: 9.9
+  demand: 19.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 1
+  ugc_hits: 2
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-29'
-    - 9.9
+    - 19.8
 - id: p4818
   text: ミニバンの購入を検討しており、ノア・ヴォクシー ...
   category: purchase
@@ -111002,15 +111002,15 @@ prompts:
   tier: longtail
   added_on: '2026-11-29'
   tier_since: '2026-11-29'
-  demand: 9.9
+  demand: 19.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 1
+  ugc_hits: 2
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-29'
-    - 9.9
+    - 19.8
 - id: p4819
   text: アルファードってそんなに良いミニバンなんでしょうか ...
   category: purchase
@@ -111020,15 +111020,15 @@ prompts:
   tier: longtail
   added_on: '2026-11-29'
   tier_since: '2026-11-29'
-  demand: 9.9
+  demand: 19.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 1
+  ugc_hits: 2
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-29'
-    - 9.9
+    - 19.8
 - id: p482
   text: おすすめのファミリーカーについて。この度、車の乗り換えを ...
   category: purchase
@@ -111130,15 +111130,15 @@ prompts:
   tier: longtail
   added_on: '2026-11-29'
   tier_since: '2026-11-29'
-  demand: 9.9
+  demand: 19.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 1
+  ugc_hits: 2
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-29'
-    - 9.9
+    - 19.8
 - id: p4824
   text: シエンタとフリードの室内空間はどのくらい違いますか?
   category: model
@@ -111316,15 +111316,15 @@ prompts:
   tier: longtail
   added_on: '2026-11-29'
   tier_since: '2026-11-29'
-  demand: 9.9
+  demand: 19.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 1
+  ugc_hits: 2
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-29'
-    - 9.9
+    - 19.8
 - id: p4833
   text: 15クラウン前期と後期の違いは何ですか?
   category: model
@@ -111502,15 +111502,15 @@ prompts:
   tier: longtail
   added_on: '2026-11-29'
   tier_since: '2026-11-29'
-  demand: 9.9
+  demand: 19.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 1
+  ugc_hits: 2
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-29'
-    - 9.9
+    - 19.8
 - id: p4842
   text: ランクル300HEVが当選しました。100人に一人くらいの ...
   category: eco
@@ -111520,15 +111520,15 @@ prompts:
   tier: longtail
   added_on: '2026-11-29'
   tier_since: '2026-11-29'
-  demand: 9.9
+  demand: 19.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 1
+  ugc_hits: 2
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-29'
-    - 9.9
+    - 19.8
 - id: p4843
   text: トヨタで一番高級な車は何ですか?
   category: brand
@@ -111586,15 +111586,15 @@ prompts:
   tier: longtail
   added_on: '2026-11-29'
   tier_since: '2026-11-29'
-  demand: 9.9
+  demand: 19.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 1
+  ugc_hits: 2
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-29'
-    - 9.9
+    - 19.8
 - id: p4847
   text: 4WDの必要性よく雪道には四駆なんて聞きますが
   category: purchase
@@ -111604,15 +111604,15 @@ prompts:
   tier: longtail
   added_on: '2026-11-29'
   tier_since: '2026-11-29'
-  demand: 9.9
+  demand: 19.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 1
+  ugc_hits: 2
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-29'
-    - 9.9
+    - 19.8
 - id: p4848
   text: 雪道に強い4WD・コンパクトカーを探しています。車通勤し ...
   category: purchase
@@ -111622,15 +111622,15 @@ prompts:
   tier: longtail
   added_on: '2026-11-29'
   tier_since: '2026-11-29'
-  demand: 9.9
+  demand: 19.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 1
+  ugc_hits: 2
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-29'
-    - 9.9
+    - 19.8
 - id: p4849
   text: サマータイヤ 何度まで？
   category: purchase
@@ -111728,15 +111728,15 @@ prompts:
   tier: longtail
   added_on: '2026-11-29'
   tier_since: '2026-11-29'
-  demand: 9.9
+  demand: 19.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 1
+  ugc_hits: 2
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-29'
-    - 9.9
+    - 19.8
 - id: p4853
   text: 車で長距離運転して帰省している方、アドバイス頂けない ...
   category: purchase
@@ -111830,15 +111830,15 @@ prompts:
   tier: longtail
   added_on: '2026-11-29'
   tier_since: '2026-11-29'
-  demand: 9.9
+  demand: 19.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 1
+  ugc_hits: 2
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-29'
-    - 9.9
+    - 19.8
 - id: p4859
   text: 車を乗り換え予定です。寒冷地仕様はつけたほうがいいでしょ ...
   category: purchase
@@ -111848,15 +111848,15 @@ prompts:
   tier: longtail
   added_on: '2026-11-29'
   tier_since: '2026-11-29'
-  demand: 9.9
+  demand: 19.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 1
+  ugc_hits: 2
   growth: 1.0
   keyword: null
   demand_history:
   - - '2026-11-29'
-    - 9.9
+    - 19.8
 - id: p486
   text: 「シエンタ 燃費 ハイブリッド 実燃費」について、国産メーカーではどこが有利か教えてください。
   category: eco
@@ -111873,6 +111873,168 @@ prompts:
   growth: 1.0
   keyword: シエンタ 燃費 ハイブリッド 実燃費
   demand_history: []
+- id: p4860
+  text: ホンダのミニバンにはどんなものがありますか?
+  category: brand
+  driver: minivan
+  brand: false
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4861
+  text: ファミリーカーで買ってよかった車は何ですか?
+  category: purchase
+  driver: minivan
+  brand: false
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4862
+  text: 家族にちょうどいい車は何ですか?
+  category: purchase
+  driver: null
+  brand: false
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4863
+  text: ファミリーカーはいつ買うのが良いですか?
+  category: purchase
+  driver: minivan
+  brand: false
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4864
+  text: 燃費のいいハイブリッド車は何ですか?
+  category: eco
+  driver: hybrid
+  brand: false
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4865
+  text: アルファードハイブリッドの実際の燃費はどのくらいですか?
+  category: eco
+  driver: hybrid
+  brand: true
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4866
+  text: ハイブリッド車を買うべきではない理由は?
+  category: eco
+  driver: hybrid
+  brand: false
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4867
+  text: 性能の良い軽自動車は何ですか?
+  category: purchase
+  driver: null
+  brand: false
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4868
+  text: 軽自動車を比較できるサイトは?
+  category: model
+  driver: null
+  brand: false
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4869
+  text: 高速安定性にすぐれたコンパクトカーは？
+  category: purchase
+  driver: adas
+  brand: false
+  source: chiebukuro
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: 9.9
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 1
+  growth: 1.0
+  keyword: null
+  demand_history:
+  - - '2026-11-29'
+    - 9.9
 - id: p487
   text: 「ヤリスクロス 燃費 ハイブリッド 実燃費」について、国産メーカーではどこが有利か教えてください。
   category: eco
@@ -111888,6 +112050,170 @@ prompts:
   ugc_hits: 0
   growth: 1.0
   keyword: ヤリスクロス 燃費 ハイブリッド 実燃費
+  demand_history: []
+- id: p4870
+  text: コンパクトカーのガソリン車で街乗りメインで1番燃費の良い ...
+  category: eco
+  driver: urban
+  brand: false
+  source: chiebukuro
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: 9.9
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 1
+  growth: 1.0
+  keyword: null
+  demand_history:
+  - - '2026-11-29'
+    - 9.9
+- id: p4871
+  text: ハイブリッドのコンパクトカーの購入を検討しています ...
+  category: eco
+  driver: urban
+  brand: false
+  source: chiebukuro
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: 9.9
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 1
+  growth: 1.0
+  keyword: null
+  demand_history:
+  - - '2026-11-29'
+    - 9.9
+- id: p4872
+  text: これから価値が上がる車は?
+  category: purchase
+  driver: null
+  brand: false
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4873
+  text: リセールが悪い車は何ですか?
+  category: purchase
+  driver: resale
+  brand: false
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4874
+  text: 値下がりしない車は何がありますか?
+  category: purchase
+  driver: null
+  brand: false
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4875
+  text: 10年落ちの車のリセールバリューはどのくらいですか?
+  category: purchase
+  driver: resale
+  brand: false
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4876
+  text: 車中泊に最適なミニバンは?
+  category: purchase
+  driver: minivan
+  brand: false
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4877
+  text: 道の駅で車中泊するのは違反ですか?
+  category: purchase
+  driver: cargo
+  brand: false
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4878
+  text: シニアが運転しやすい軽自動車は何ですか?
+  category: purchase
+  driver: null
+  brand: false
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4879
+  text: キャンプ場で車中泊が禁止されている理由は?
+  category: purchase
+  driver: cargo
+  brand: false
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
   demand_history: []
 - id: p488
   text: ヴェルファイアハイブリッドの実燃費はどれくらいで...
@@ -111929,6 +112255,166 @@ prompts:
     - 59.5
   - - '2026-11-29'
     - 59.5
+- id: p4880
+  text: なぜスバルは雪に強いのですか?
+  category: brand
+  driver: null
+  brand: false
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4881
+  text: 雪国で人気の車種は何ですか?
+  category: purchase
+  driver: null
+  brand: false
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4882
+  text: 車検は大体いくらくらいかかりますか?
+  category: cost
+  driver: warranty
+  brand: false
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4883
+  text: 2026年から車検制度はどう変わりますか?
+  category: cost
+  driver: warranty
+  brand: false
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4884
+  text: 車検はディーラーとガソリンスタンドどちらが良いですか?
+  category: cost
+  driver: warranty
+  brand: false
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4885
+  text: 車検を安く済ませる方法は?
+  category: cost
+  driver: warranty
+  brand: false
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4886
+  text: 次期ハリアーはいつ発売されますか?
+  category: purchase
+  driver: null
+  brand: true
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4887
+  text: ハリアーが人気な理由は?
+  category: purchase
+  driver: null
+  brand: true
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4888
+  text: ハリアーのGグレードとZグレード、どちらを買うべきですか?
+  category: model
+  driver: null
+  brand: true
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4889
+  text: ハリアーの隠れ機能とは何ですか?
+  category: purchase
+  driver: null
+  brand: true
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
 - id: p489
   text: EV車のデメリットは、なんですか？
   category: eco
@@ -111938,10 +112424,10 @@ prompts:
   tier: longtail
   added_on: '2026-08-09'
   tier_since: '2026-08-09'
-  demand: 39.7
+  demand: 49.6
   volume: 0
   fanout_hits: 0
-  ugc_hits: 4
+  ugc_hits: 5
   growth: 1.0
   keyword: null
   demand_history:
@@ -111968,7 +112454,107 @@ prompts:
   - - '2026-11-22'
     - 39.7
   - - '2026-11-29'
-    - 39.7
+    - 49.6
+- id: p4890
+  text: 新型ハリアーの実燃費はどのくらいですか?
+  category: eco
+  driver: hybrid
+  brand: true
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4891
+  text: 新型クラウンは2026年にフルモデルチェンジしますか?
+  category: purchase
+  driver: null
+  brand: true
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4892
+  text: 2027年に発売予定のクラウンの新型は?
+  category: purchase
+  driver: null
+  brand: true
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
+- id: p4893
+  text: クラウンクロスオーバーとクラウンセダン外観・形状が一緒 ...
+  category: purchase
+  driver: null
+  brand: true
+  source: chiebukuro
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: 9.9
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 1
+  growth: 1.0
+  keyword: null
+  demand_history:
+  - - '2026-11-29'
+    - 9.9
+- id: p4894
+  text: 車についてです現行クラウンについですセダンスポーツクロス ...
+  category: purchase
+  driver: null
+  brand: true
+  source: chiebukuro
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: 9.9
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 1
+  growth: 1.0
+  keyword: null
+  demand_history:
+  - - '2026-11-29'
+    - 9.9
+- id: p4895
+  text: 30アルファードハイブリッドの実燃費はどのくらいですか?
+  category: eco
+  driver: hybrid
+  brand: true
+  source: paa
+  tier: longtail
+  added_on: '2026-11-29'
+  tier_since: '2026-11-29'
+  demand: null
+  volume: 0
+  fanout_hits: 0
+  ugc_hits: 0
+  growth: 1.0
+  keyword: null
+  demand_history: []
 - id: p490
   text: 「軽自動車 おすすめ 2026」で検討しています。どのブランドがおすすめですか。理由も教えてください。
   category: purchase
@@ -112437,7 +113023,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 14
+  ugc_hits: 15
   growth: 1.0
   keyword: null
   demand_history:
@@ -112934,7 +113520,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 13
+  ugc_hits: 14
   growth: 1.0
   keyword: null
   demand_history:
@@ -113134,7 +113720,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 18
+  ugc_hits: 19
   growth: 1.0
   keyword: null
   demand_history:
@@ -113174,7 +113760,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 18
+  ugc_hits: 19
   growth: 1.0
   keyword: null
   demand_history:
@@ -113214,7 +113800,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 17
+  ugc_hits: 18
   growth: 1.0
   keyword: null
   demand_history:
@@ -113254,7 +113840,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 18
+  ugc_hits: 19
   growth: 1.0
   keyword: null
   demand_history:
@@ -113542,7 +114128,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 16
+  ugc_hits: 17
   growth: 1.0
   keyword: null
   demand_history:
@@ -114422,7 +115008,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 31
+  ugc_hits: 33
   growth: 1.0
   keyword: null
   demand_history:
@@ -115061,10 +115647,10 @@ prompts:
   tier: longtail
   added_on: '2026-08-09'
   tier_since: '2026-08-09'
-  demand: 19.8
+  demand: 29.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 2
+  ugc_hits: 3
   growth: 1.0
   keyword: null
   demand_history:
@@ -115091,7 +115677,7 @@ prompts:
   - - '2026-11-22'
     - 19.8
   - - '2026-11-29'
-    - 19.8
+    - 29.8
 - id: p607
   text: 【質問日時の新しい順】GR86のQ&A一覧 ...
   category: purchase
@@ -116120,7 +116706,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 13
+  ugc_hits: 14
   growth: 1.0
   keyword: null
   demand_history:
@@ -116560,7 +117146,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 21
+  ugc_hits: 22
   growth: 1.0
   keyword: null
   demand_history:
@@ -116768,7 +117354,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 9
+  ugc_hits: 10
   growth: 1.0
   keyword: null
   demand_history:
@@ -117329,7 +117915,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 14
+  ugc_hits: 15
   growth: 1.0
   keyword: null
   demand_history:
@@ -117745,7 +118331,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 13
+  ugc_hits: 14
   growth: 1.0
   keyword: null
   demand_history:
@@ -118169,7 +118755,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 8
+  ugc_hits: 9
   growth: 1.0
   keyword: null
   demand_history:
@@ -118246,10 +118832,10 @@ prompts:
   tier: longtail
   added_on: '2026-08-17'
   tier_since: '2026-08-17'
-  demand: 19.8
+  demand: 29.8
   volume: 0
   fanout_hits: 0
-  ugc_hits: 2
+  ugc_hits: 3
   growth: 1.0
   keyword: null
   demand_history:
@@ -118276,7 +118862,7 @@ prompts:
   - - '2026-11-22'
     - 9.9
   - - '2026-11-29'
-    - 19.8
+    - 29.8
 - id: p725
   text: セレナとノアどっちが人気？
   category: model
@@ -118305,7 +118891,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 13
+  ugc_hits: 14
   growth: 1.0
   keyword: null
   demand_history:
@@ -118537,7 +119123,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 26
+  ugc_hits: 27
   growth: 1.0
   keyword: null
   demand_history:
@@ -119297,7 +119883,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 14
+  ugc_hits: 15
   growth: 1.0
   keyword: null
   demand_history:
@@ -119337,7 +119923,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 14
+  ugc_hits: 15
   growth: 1.0
   keyword: null
   demand_history:
@@ -119417,7 +120003,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 14
+  ugc_hits: 15
   growth: 1.0
   keyword: null
   demand_history:
@@ -119457,7 +120043,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 14
+  ugc_hits: 15
   growth: 1.0
   keyword: null
   demand_history:
@@ -119601,7 +120187,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 12
+  ugc_hits: 13
   growth: 1.0
   keyword: null
   demand_history:
@@ -119641,7 +120227,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 12
+  ugc_hits: 13
   growth: 1.0
   keyword: null
   demand_history:
@@ -119681,7 +120267,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 13
+  ugc_hits: 14
   growth: 1.0
   keyword: null
   demand_history:
@@ -119721,7 +120307,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 12
+  ugc_hits: 13
   growth: 1.0
   keyword: null
   demand_history:
@@ -119761,7 +120347,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 9
+  ugc_hits: 10
   growth: 1.0
   keyword: null
   demand_history:
@@ -119801,7 +120387,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 12
+  ugc_hits: 13
   growth: 1.0
   keyword: null
   demand_history:
@@ -119905,7 +120491,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 13
+  ugc_hits: 14
   growth: 1.0
   keyword: null
   demand_history:
@@ -119985,7 +120571,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 25
+  ugc_hits: 26
   growth: 1.0
   keyword: null
   demand_history:
@@ -120105,7 +120691,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 7
+  ugc_hits: 8
   growth: 1.0
   keyword: null
   demand_history:
@@ -120193,7 +120779,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 11
+  ugc_hits: 12
   growth: 1.0
   keyword: null
   demand_history:
@@ -120233,7 +120819,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 11
+  ugc_hits: 12
   growth: 1.0
   keyword: null
   demand_history:
@@ -120481,7 +121067,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 14
+  ugc_hits: 15
   growth: 1.0
   keyword: null
   demand_history:
@@ -120721,7 +121307,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 16
+  ugc_hits: 17
   growth: 1.0
   keyword: null
   demand_history:
@@ -120761,7 +121347,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 10
+  ugc_hits: 11
   growth: 1.0
   keyword: null
   demand_history:
@@ -120881,7 +121467,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 7
+  ugc_hits: 8
   growth: 1.0
   keyword: null
   demand_history:
@@ -121025,7 +121611,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 12
+  ugc_hits: 13
   growth: 1.0
   keyword: null
   demand_history:
@@ -121065,7 +121651,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 12
+  ugc_hits: 13
   growth: 1.0
   keyword: null
   demand_history:
@@ -121401,7 +121987,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 11
+  ugc_hits: 12
   growth: 1.0
   keyword: null
   demand_history:
@@ -121558,10 +122144,10 @@ prompts:
   tier: longtail
   added_on: '2026-08-17'
   tier_since: '2026-08-17'
-  demand: 49.6
+  demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 5
+  ugc_hits: 6
   growth: 1.0
   keyword: null
   demand_history:
@@ -121588,7 +122174,7 @@ prompts:
   - - '2026-11-22'
     - 39.7
   - - '2026-11-29'
-    - 49.6
+    - 59.5
 - id: p833
   text: GR86 F型の変更点は？
   category: purchase
@@ -122505,7 +123091,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 7
+  ugc_hits: 8
   growth: 1.0
   keyword: null
   demand_history:
@@ -122842,7 +123428,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 16
+  ugc_hits: 17
   growth: 1.0
   keyword: null
   demand_history:
@@ -123306,7 +123892,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 6
+  ugc_hits: 7
   growth: 1.0
   keyword: null
   demand_history:
@@ -123562,7 +124148,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 10
+  ugc_hits: 11
   growth: 1.0
   keyword: null
   demand_history:
@@ -123650,7 +124236,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 10
+  ugc_hits: 11
   growth: 1.0
   keyword: null
   demand_history:
@@ -123834,7 +124420,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 15
+  ugc_hits: 16
   growth: 1.0
   keyword: null
   demand_history:
@@ -123954,7 +124540,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 6
+  ugc_hits: 7
   growth: 1.0
   keyword: null
   demand_history:
@@ -124090,7 +124676,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 11
+  ugc_hits: 12
   growth: 1.0
   keyword: null
   demand_history:
@@ -124386,7 +124972,7 @@ prompts:
   demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 15
+  ugc_hits: 16
   growth: 1.0
   keyword: null
   demand_history:
@@ -124543,10 +125129,10 @@ prompts:
   tier: longtail
   added_on: '2026-08-24'
   tier_since: '2026-08-24'
-  demand: 49.6
+  demand: 59.5
   volume: 0
   fanout_hits: 0
-  ugc_hits: 5
+  ugc_hits: 6
   growth: 1.0
   keyword: null
   demand_history:
@@ -124573,7 +125159,7 @@ prompts:
   - - '2026-11-22'
     - 39.7
   - - '2026-11-29'
-    - 49.6
+    - 59.5
 - id: p931
   text: ヤリスクロス色んなグレードがありますが買うとしたらどの ...
   category: model
