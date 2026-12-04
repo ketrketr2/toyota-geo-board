@@ -8735,14 +8735,14 @@
   "other_ai": 5
  },
  "2026-12-03": {
-  "chatgpt": 1252,
-  "gemini": 13,
+  "chatgpt": 1377,
+  "gemini": 16,
   "copilot": 10,
   "grok": 0,
   "deepseek": 0,
   "claude": 0,
   "perplexity": 3,
   "doubao": 5,
-  "other_ai": 2
+  "other_ai": 3
  }
 }
