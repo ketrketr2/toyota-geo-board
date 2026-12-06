@@ -15973,1175 +15973,426 @@
   },
   {
     "date": "2026-12-06",
-    "candidates": 434,
+    "candidates": 407,
     "added": [
       {
-        "id": "p4896",
-        "text": "「ミニバン おすすめ スタッドレスタイヤ」について、失敗しない選び方を教えてください。",
-        "source": "suggest",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4897",
-        "text": "新車で人気なミニバンは何ですか?",
+        "id": "p5063",
+        "text": "ミニバンはいつ必要ですか?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p4898",
-        "text": "ミニバンとSUV、どちらが良いですか?",
+        "id": "p5064",
+        "text": "ファミリー向けのミニバンで人気な車種は?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p4899",
-        "text": "ミニバンとはどういう車ですか?",
+        "id": "p5065",
+        "text": "SUVとは、どのような車ですか?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p4900",
-        "text": "世界で一番売れているSUVは何ですか?",
+        "id": "p5066",
+        "text": "燃費が最も良いファミリーカーは何ですか?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p4901",
-        "text": "国産車の中でかっこいいと評判の車は?",
+        "id": "p5067",
+        "text": "30代でモテる車は何ですか?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p4902",
-        "text": "4WDのコンパクトSUVのおすすめは?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4903",
-        "text": "全高1550mm以下のSUVにはどんなものがありますか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4904",
-        "text": "子供3人家族におすすめのクルマは?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4905",
-        "text": "4人家族におすすめのトヨタの車は何ですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4906",
-        "text": "子供が3人になり、ファミリーカーの購入を検討してます。車 ...",
+        "id": "p5068",
+        "text": "ヤリスクロスハイブリッドに乗っている方、実燃費を教えて ...",
         "source": "chiebukuro",
         "demand": 9.9,
         "volume": 0
       },
       {
-        "id": "p4907",
-        "text": "ハイオクを使うと燃費が良くなるって本当ですか?",
+        "id": "p5069",
+        "text": "長距離でも疲れにくいコンパクトカーは?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p4908",
-        "text": "ハイブリッド車をやめたほうが良いですか?",
+        "id": "p5070",
+        "text": "乗り心地の良いコンパクトカーは何ですか?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p4909",
-        "text": "WLTCモードと実燃費の差はどのくらいですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4910",
-        "text": "ハイブリッド車で一番燃費のいい車は何？",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4911",
-        "text": "80系ヴォクシーハイブリッドの燃費について",
+        "id": "p5071",
+        "text": "車の買い換えを考えています。今乗っている車は自動ブレーキ ...",
         "source": "chiebukuro",
         "demand": 9.9,
         "volume": 0
       },
       {
-        "id": "p4912",
-        "text": "電気自動車のデメリットは何ですか?",
+        "id": "p5072",
+        "text": "壊れにくいコンパクトカーのおすすめは?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p4913",
-        "text": "電気自動車(EV)の耐用年数はどのくらいですか?",
+        "id": "p5073",
+        "text": "車の維持費の平均はいくらですか?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p4914",
-        "text": "ハイブリッド車に乗ると、何年乗れば元が取れますか?",
+        "id": "p5074",
+        "text": "SUVの維持費が安い車種は何ですか?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p4915",
-        "text": "軽自動車の人気ランキングは何ですか?",
+        "id": "p5075",
+        "text": "車の納期に良い日はいつですか?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p4916",
-        "text": "女性に人気の軽自動車は?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4917",
-        "text": "買ってよかった新車は何ですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4918",
-        "text": "かっこいいコンパクトカーのおすすめは?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4919",
-        "text": "おばさんが乗る車のおすすめは?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4920",
-        "text": "街乗りで実燃費25km/Lは良い方ですか？コンパクトカーなら ...",
+        "id": "p5076",
+        "text": "残価設定ローンでの新車購入新車購入予定で、スズキの ...",
         "source": "chiebukuro",
         "demand": 9.9,
         "volume": 0
       },
       {
-        "id": "p4921",
-        "text": "コンパクトカーと軽自動車は 性能や値段を考えると ...",
+        "id": "p5077",
+        "text": "外車・輸入車におすすめのカーリースはどこですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p5078",
+        "text": "自動車リース大手4社はどこですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p5079",
+        "text": "車中泊で絶対にしてはいけない4つのNG行為は何ですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p5080",
+        "text": "自分と妻と子供の3人で車中泊できるおすすめの軽自動車は ...",
         "source": "chiebukuro",
         "demand": 9.9,
         "volume": 0
       },
       {
-        "id": "p4922",
-        "text": "自動ブレーキで一番いい車は?",
+        "id": "p5081",
+        "text": "雪に強い高級車のおすすめは?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p4923",
-        "text": "自動ブレーキのデメリットは何ですか?",
+        "id": "p5082",
+        "text": "雪道でも安全なトヨタ車は?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p4924",
-        "text": "自動ブレーキのメーカーランキングは?",
+        "id": "p5083",
+        "text": "初めて買った車は何年乗るのが一般的ですか?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p4925",
-        "text": "安全な性能が高いメーカーはどこですか?",
+        "id": "p5084",
+        "text": "初心者に向かない車は何ですか?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p4926",
-        "text": "歩行者への自動ブレーキ性能の高い軽自動車を教えて下さい ...",
+        "id": "p5085",
+        "text": "奈良で大人が遊べる場所はどこですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p5086",
+        "text": "奈良で最近起きたニュースは何ですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p5087",
+        "text": "奈良には世界遺産は何がありますか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p5088",
+        "text": "奈良観光のモデルコースは?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p5089",
+        "text": "車を買うなら新車か中古車どちらを買いますか？理由を教えて ...",
         "source": "chiebukuro",
         "demand": 9.9,
         "volume": 0
       },
       {
-        "id": "p4927",
-        "text": "自動ブレーキの義務化を嫌がる方は自分の運転技術に絶対の ...",
+        "id": "p5090",
+        "text": "自動車重量税はいつ改正されますか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p5091",
+        "text": "2026年に軽自動車はどう変わるのでしょうか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p5092",
+        "text": "13年以降の軽自動車の税金はどうなりますか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p5093",
+        "text": "自動車税はいつ廃止または減税になりますか ...",
         "source": "chiebukuro",
         "demand": 9.9,
         "volume": 0
       },
       {
-        "id": "p4928",
-        "text": "高速600キロ一人で運転、疲れない方法教えてほしいです。",
+        "id": "p5094",
+        "text": "自動車税と自動車取得税っていつからどう変わるのでしょうか ...",
         "source": "chiebukuro",
         "demand": 9.9,
         "volume": 0
       },
       {
-        "id": "p4929",
-        "text": "SUVで価値が下がらない車種は?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4930",
-        "text": "リセールバリュー なぜ高い？",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4931",
-        "text": "お金持ちがよく乗っている車は?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4932",
-        "text": "10年落ちの軽自動車のリセールバリューはどのくらいですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4933",
-        "text": "軽自動車のリセールバリューについて質問です。最近、車の ...",
+        "id": "p5095",
+        "text": "自動車税廃止の記事を見ましたがよく理解ができません。普段 ...",
         "source": "chiebukuro",
         "demand": 9.9,
         "volume": 0
       },
       {
-        "id": "p4934",
-        "text": "一番コスパの良い車は何ですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4935",
-        "text": "車を2週間乗らないとどうなる?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4936",
-        "text": "手取り15万円で車を維持するのに必要な費用はどのくらいですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4937",
-        "text": "軽自動車は維持費が安いと思い探していると、そうでもないの ...",
+        "id": "p5096",
+        "text": "登録から13年たった軽自動車は12900円なんですね7200円の ...",
         "source": "chiebukuro",
         "demand": 9.9,
         "volume": 0
       },
       {
-        "id": "p4938",
-        "text": "新車の納期の平均はどのくらいですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4939",
-        "text": "ガリバーで入金してから納車までどのくらいかかりますか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4940",
-        "text": "5月に自動車税を納めた後、車を買い替えてもいいですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4941",
-        "text": "トヨタはなぜ納期長いのですか？",
+        "id": "p5097",
+        "text": "自動車税が2026年3月から廃止みたいですが",
         "source": "chiebukuro",
         "demand": 9.9,
         "volume": 0
       },
       {
-        "id": "p4942",
-        "text": "BMWの残価設定でローン金利はどのくらいですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4943",
-        "text": "残クレで車をこすってしまった場合、どうすればいいですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4944",
-        "text": "残価設定のリースのデメリットは何ですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4945",
-        "text": "一括で変えるお金はあるのに残クレで車を買う？ってどう思い ...",
+        "id": "p5098",
+        "text": "軽自動車の重量税の金額変更について先日、車検に出し終えた ...",
         "source": "chiebukuro",
         "demand": 9.9,
         "volume": 0
       },
       {
-        "id": "p4946",
-        "text": "トヨタの残クレは結局得なんですか？損何ですか？",
+        "id": "p5099",
+        "text": "2026年の自動車重量税はどうなりますか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p5100",
+        "text": "重量税は廃車にしたら戻ってきますか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p5101",
+        "text": "2026年に軽自動車税は上がるのでしょうか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p5102",
+        "text": "重量税はなくなりますか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p5103",
+        "text": "EV のバッテリーは 何年もつ？",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p5104",
+        "text": "トヨタ ハリアーのガソリン車は廃止されますか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p5105",
+        "text": "トヨタが嫌いな理由は?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p5106",
+        "text": "ハリアーはハイブリッドとPHEV、どちらが良いですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p5107",
+        "text": "新型ハリアーはいつ発売されますか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p5108",
+        "text": "フリードハイブリッドとガソリン車、どちらの方が燃費が良いですか?",
+        "source": "paa",
+        "demand": null,
+        "volume": 0
+      },
+      {
+        "id": "p5109",
+        "text": "7人乗りシエンタと6人乗りフリードで迷っています ...",
         "source": "chiebukuro",
         "demand": 9.9,
         "volume": 0
       },
       {
-        "id": "p4947",
-        "text": "車のサブスクでどこがいいですか?",
+        "id": "p5110",
+        "text": "2027年に発売予定のトヨタの新型車は何ですか?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p4948",
-        "text": "カーリースと一括購入、どちらがお得ですか?",
+        "id": "p5111",
+        "text": "トヨタのニュークラウンはいつ発表されましたか?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p4949",
-        "text": "車のサブスクはお得ですか？新車購入するか迷っています。お ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p4950",
-        "text": "車中泊で寒くて寝れない場合、どうすればいいですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4951",
-        "text": "コンビニで車中泊してもいいですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4952",
-        "text": "雪国に強い軽自動車は何ですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4953",
-        "text": "4WDのノーマルタイヤは雪道で走れますか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4954",
-        "text": "ランドクルーザーは雪道に強いですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4955",
-        "text": "クロスビーってコンパクトカーの中では雪道に強い方 ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p4956",
-        "text": "高齢者に優しい自動車は何ですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4957",
-        "text": "コンパクトカーで一番安全な車は何ですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4958",
-        "text": "運転しても疲れない車は何ですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4959",
-        "text": "高齢者が乗り降りしやすい軽自動車を教えてください現在は ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p4960",
-        "text": "社会人は何年目くらいで車を買うことができますか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4961",
-        "text": "初めてできた車は何ですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4962",
-        "text": "来年から新卒で働くにあたり、中古車購入を検討してます。秋 ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p4963",
-        "text": "25卒で、社会人一年目です。車を購入したいと考えています ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p4964",
-        "text": "中古車で一番コスパが良いのは何ですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4965",
-        "text": "中古で買ってはいけない車の特徴は何ですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4966",
-        "text": "中古車選びで迷っています。みなさんならどれ選びますか？",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p4967",
-        "text": "車検にかかる費用はどのくらいですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4968",
-        "text": "なぜディーラーの車検は高いのですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4969",
-        "text": "ユーザー車検ってどれくらい安くなるなんですか? 整備点検を ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p4970",
-        "text": "自動車税はいつ決まりますか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4971",
-        "text": "自動車税が来ないのはなぜ？",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4972",
-        "text": "自動車を買うのに一番良い月は?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4973",
-        "text": "重量税とは何ですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4974",
-        "text": "自動車重量税は、いつ変わりますか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4975",
-        "text": "廃車になった場合、重量税は戻りますか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4976",
-        "text": "環境性能割はいつ廃止されましたか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4977",
-        "text": "自動車重量税はなぜおかしいのですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4978",
-        "text": "もし自動車関係の税金をすべて廃止したらどうなりますか？AI ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p4979",
-        "text": "自動車重量税、上げてもよくない？！って最近思うのですが ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p4980",
-        "text": "今回廃止される自動車税とは排気量で決まるものですか？重量 ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p4981",
-        "text": "車検の重量税について質問です。 動画などで、2026年より13 ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p4982",
-        "text": "重量税を大きく変えていくというヤフーオーサーのコメントが ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p4983",
-        "text": "自動車税と重量税を廃止したらどうなるんですか？車にかかる ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p4984",
-        "text": "電気自動車の補助金はいくらもらえますか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4985",
-        "text": "ガソリン車をEVに変換する方法は?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4986",
-        "text": "日産リーフ 充電 1回 いくら？",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4987",
-        "text": "電気自動車をやめた方がいい理由は?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4988",
-        "text": "2026.1月から電気自動車の補助金が減額されるそうですが",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p4989",
-        "text": "CEV補助金について質問です。直近のニュース ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p4990",
-        "text": "テスラyを購入しようと思ってますが、今からの購入で国の ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p4991",
-        "text": "【EV補助金について】",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p4992",
-        "text": "EV補助金2027年1月1日から大幅減額になるらしいのですが、...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p4993",
-        "text": "CEVの補助金について質問します。",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p4994",
-        "text": "旧車をやめた方がいいのはなぜですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4995",
-        "text": "自動車税は、車を買い替えた時に還付されますか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4996",
-        "text": "2026年から自動車税はどう変わりますか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p4997",
-        "text": "車の買い替えを考えてます。そこで、自動車税...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p4998",
-        "text": "車買い替え時の自動車税戻りますか？税金税務署新車二重払い？",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p4999",
-        "text": "多くの人はやはり13年経った後の重量税、自動車税の増量の ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p5000",
-        "text": "日本って車に対する税金高すぎませんか！？なぜ排気量や車重 ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p5001",
-        "text": "14年目から車税が高くなると聞いたのですが",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p5002",
-        "text": "軽自動車の自動車税が上がるようですが、この増税をきっかけに ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p5003",
-        "text": "ハリアーにはハイブリッド車はありますか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5004",
-        "text": "ハリアーは高級車ではないのですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5005",
-        "text": "ハリアーはやめたほうが良いですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5006",
-        "text": "トヨタのハリアーについてなんですけど、6月11日に一部改良 ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p5007",
-        "text": "60ハリアーのターボに乗っているのですが、なぜ新型ハリアー ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p5008",
-        "text": "ガソリン車は日本でいつまで乗れますか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5009",
-        "text": "ハリアーハイブリッドの燃料は何ですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5010",
-        "text": "ハリアーPHEVの電気代はいくらですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5011",
-        "text": "ハリアーPHEVを納車してから7か月ほど経ちます。現在まで ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p5012",
-        "text": "ハリアーかRAV4のPHEVが気になってますが、価格とか走行性...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p5013",
-        "text": "皆様が買うとしたらハリアーハイブリッドかハリアーPHEV ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p5014",
-        "text": "中古でハリアーの最新モデルを購入しようかと思います。今 ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p5015",
-        "text": "2026年にハリアーの一部改良モデルは登場しますか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5016",
-        "text": "2027年にフルモデルチェンジする新型車は?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5017",
-        "text": "新型ハリアーで人気のグレードは何ですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5018",
-        "text": "フリードとシエンタの中古車を比較すると、どちらが良いですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5019",
-        "text": "フリードハイブリッドは、何年くらい乗れますか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5020",
-        "text": "フリードハイブリッドの燃費が悪いのはなぜですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5021",
-        "text": "新型車に関する情報はありますか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5022",
-        "text": "シエンタとフリードの実燃費はどのくらい違いますか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5023",
-        "text": "シエンタは2028年にフルモデルチェンジしますか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5024",
-        "text": "クラウン後期 何年から？",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5025",
-        "text": "新型クラウン いつでる？",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5026",
-        "text": "トヨタ カローラは2026年にモデルチェンジしますか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5027",
-        "text": "車が大好きで、特に新型クラウンセダンに憧れています。25歳 ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p5028",
-        "text": "クラウンクロスオーバーはどんな人におすすめですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5029",
-        "text": "クラウンの全幅はどのくらいですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5030",
-        "text": "ランドクルーザー300 ハイブリッドは日本で導入されますか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5031",
-        "text": "ランドクルーザーの欠点は何ですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5032",
-        "text": "ランクル300リッターで何キロくらい走れますか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5033",
-        "text": "ランドクルーザー300の新型の値段はいくらですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5034",
-        "text": "ランクル プラドの新車は買えないのですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5035",
-        "text": "2026年のランドクルーザー250の納期はどのくらいですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5036",
-        "text": "ランクル300 どのくらい待つ？",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5037",
-        "text": "ランクル300を注文しましたが、納期が未定のままです。当初 ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p5038",
-        "text": "新型ヤリスクロスは4WDですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5039",
-        "text": "ヤリスの4WDの評判はどうですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5040",
-        "text": "2026年式のヤリスクロスのレビューはどうですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5041",
-        "text": "トヨタライズハイブリッドの新車価格はいくらですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5042",
-        "text": "トヨタは扱いやすいサイズと宣伝していますが、レクサスRX ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p5043",
-        "text": "雪に強い車は何ですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5044",
-        "text": "カローラ クロスのスノーモードとは何ですか?",
-        "source": "paa",
-        "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5045",
-        "text": "三菱 アイ 4WDは雪道でどうですか?",
+        "id": "p5112",
+        "text": "クラウンエステート G のグレードは何がありますか?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p5046",
-        "text": "クロスビー(4WD)と、ジムニーノマドどちらが雪道に強い？ ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p5047",
-        "text": "スタッドレスタイヤは、どのくらいの雪から履けばいいですか?",
+        "id": "p5113",
+        "text": "クラウンクロスオーバーと似ている車は何ですか?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p5048",
-        "text": "オールシーズンタイヤをやめた方がいいのはなぜですか?",
+        "id": "p5114",
+        "text": "クラウンアスリートとクラウンロイヤル、どちらを買うべきですか?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p5049",
-        "text": "高速道路で冬用タイヤの規制はどこですか?",
+        "id": "p5115",
+        "text": "クラウン コンフォートとクラウン セダンの違いは何ですか?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p5050",
-        "text": "都道府県のスタッドレスタイヤの装着率はどのくらいですか?",
+        "id": "p5116",
+        "text": "ランクル300 何 ヶ月 待ち？",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p5051",
-        "text": "運転 長距離 どれくらい？",
+        "id": "p5117",
+        "text": "雪道に強いコンパクト4WDのおすすめは?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p5052",
-        "text": "ロードノイズが少ない車は何ですか?",
+        "id": "p5118",
+        "text": "長距離走るのに疲れにくい車は何ですか?",
         "source": "paa",
         "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5053",
-        "text": "とにかく長距離乗っても街を走っても疲れない乗り心地の良い ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p5054",
-        "text": "皆さんがこれまで「長距離でも快適で酔わず疲れずに乗れた ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p5055",
-        "text": "長距離ドライブに向いている車選び。",
-        "source": "chiebukuro",
-        "demand": 9.9,
         "volume": 0
       },
       {
-        "id": "p5056",
-        "text": "寒冷地仕様と標準仕様の価格差はどのくらいですか?",
+        "id": "p5119",
+        "text": "トヨタの寒冷地仕様はいらないですか?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p5057",
-        "text": "ノアの寒冷地仕様は必要ですか?",
+        "id": "p5120",
+        "text": "寒冷地仕様がないメーカーはどこですか?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p5058",
-        "text": "RAV4の寒冷地仕様にはどのようなものがありますか?",
+        "id": "p5121",
+        "text": "エアコンが寒冷地仕様でないとどうなりますか?",
         "source": "paa",
         "demand": null,
         "volume": 0
       },
       {
-        "id": "p5059",
-        "text": "RAV4の寒冷地仕様のデメリットは何ですか?",
+        "id": "p5122",
+        "text": "寒冷地仕様が必要な地域はどこですか?",
         "source": "paa",
         "demand": null,
-        "volume": 0
-      },
-      {
-        "id": "p5060",
-        "text": "自動車の「寒冷地仕様」について",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p5061",
-        "text": "関東平野部で寒冷地仕様のエアコンなんて必要ないですよね ...",
-        "source": "chiebukuro",
-        "demand": 9.9,
-        "volume": 0
-      },
-      {
-        "id": "p5062",
-        "text": "長野市内に住むなら、車は寒冷地仕様じゃないとダメですか？",
-        "source": "chiebukuro",
-        "demand": 9.9,
         "volume": 0
       }
     ],
@@ -17151,7 +16402,7 @@
     "tiers": {
       "strategic": 31,
       "core": 63,
-      "longtail": 4518,
+      "longtail": 4578,
       "car": 320,
       "car_bench": 11,
       "local": 87
@@ -17159,7 +16410,7 @@
     "tiers_before": {
       "strategic": 31,
       "core": 63,
-      "longtail": 4351,
+      "longtail": 4518,
       "car": 320,
       "car_bench": 11,
       "local": 87
