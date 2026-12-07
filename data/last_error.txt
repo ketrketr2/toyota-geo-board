@@ -1,6 +1,6 @@
 2026-12-07 live実行が失敗しました
 期待252件 / 取得188件 / 面別 {'chatgpt': 63, 'aio': 62, 'aimode': 63, 'gemini': 0}
-実費 {'usd': 4.1134, 'calls': 188}
+実費 {'usd': 4.1475, 'calls': 188}
 
 p130/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p100/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
@@ -25,6 +25,7 @@ p128/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p459/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p462/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p469/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
+p096/aio run0: RuntimeError: 40101 Internal SE Server Error.
 p473/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p511/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p589/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
@@ -41,4 +42,3 @@ p090/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p041/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p021/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p095/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p065/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
