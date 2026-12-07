@@ -1,9 +1,9 @@
 {
- "id": "20261105d",
+ "id": "20261207a",
  "actions": [
-  "share_file"
+  "check_now",
+  "claude_check"
  ],
- "sealed_payload": "oE9TiSzENcj+F7cNxmuZ34gGEJWopCl5GTkRTJb/Sje/XmtY3wIb1ux1iLxboilV8hbBLjF9KPyxRACLPHSM8baTiZP1gO7mE3h8Lz+xXxmjSe64nJPya/VpkqOQ9q+kYBTgGpGuFYUpM0uid1BQSScWFEA0/syygEVPT95pyyUcB3UdDAmbdnirRB2Wduwg09vekUR+rYLYqizPf1iY+KLotxo49cCOGX7Ye6eQ35CjV66XFRP0dtIf5YSIaRHqHJWoY+R4JwEtA60U4JxMVHvcuTOAjY7BFZaMQX9Qmnvm3mHjHy4T1wZ5HBPSlEeuHbQBvyj/LieNe7aClra6oawa7QzEkoAyLN9MpyvoR3K3vtnAl7TSvBsRQP1/TTMGpT+kWteMJtoFMqn8QfFHrqx9U8gOvxD8w1c/6xxb10BsgIQg",
  "requester_pub": "ERmJwG5DOwbNvHJdbknaPM2mMwYfZcC9w2FDwiqdbiA=",
- "note": "報告スレッドへのファイル共有（中身は封済み）"
+ "note": "点検（読み取りのみ）"
 }
