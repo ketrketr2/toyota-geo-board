@@ -1,9 +1,10 @@
 {
- "id": "20261207a",
+ "id": "20261207b",
  "actions": [
   "check_now",
-  "claude_check"
+  "claude_check",
+  "diag"
  ],
- "requester_pub": "ERmJwG5DOwbNvHJdbknaPM2mMwYfZcC9w2FDwiqdbiA=",
+ "requester_pub": "q5+3hn2R/yHpqaYju04Zk9twBp99PESvVQgg6jv4vXo=",
  "note": "点検（読み取りのみ）"
 }
