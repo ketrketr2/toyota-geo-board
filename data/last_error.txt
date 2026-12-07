@@ -1,9 +1,9 @@
-2026-12-03 live実行が失敗しました
+2026-12-07 live実行が失敗しました
 期待252件 / 取得188件 / 面別 {'chatgpt': 63, 'aio': 62, 'aimode': 63, 'gemini': 0}
-実費 {'usd': 4.0387, 'calls': 188}
+実費 {'usd': 4.1134, 'calls': 188}
 
-p100/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p130/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
+p100/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p140/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p099/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p061/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
