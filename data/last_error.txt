@@ -1,27 +1,27 @@
 2026-12-14 live実行が失敗しました
-期待252件 / 取得124件 / 面別 {'chatgpt': 0, 'aio': 61, 'aimode': 63, 'gemini': 0}
-実費 {'usd': 0.49, 'calls': 124}
+期待252件 / 取得125件 / 面別 {'chatgpt': 0, 'aio': 62, 'aimode': 63, 'gemini': 0}
+実費 {'usd': 0.494, 'calls': 125}
 
 p130/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p100/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
+p130/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p100/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p140/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p130/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p140/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p099/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p099/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p061/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p123/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p061/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p105/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
+p123/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p123/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
+p105/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p105/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p074/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p032/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p074/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
+p032/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p032/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p020/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p020/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
+p020/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p136/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p136/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p127/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
@@ -37,8 +37,8 @@ p096/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p114/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p114/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p062/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p129/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p062/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
+p129/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p129/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p128/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
 p128/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
