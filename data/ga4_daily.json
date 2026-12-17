@@ -1,10 +1,10 @@
 {
  "_meta": {
   "source": "GA4 property 324699885 (toyota.jp) via Windsor.ai（ga4-daily が毎朝更新）",
-  "fetched": "2026-12-16",
+  "fetched": "2026-12-17",
   "coverage": [
    "2024-10-01",
-   "2026-12-15"
+   "2026-12-16"
   ],
   "refresh": "直近10日は毎朝取り直し（前日分は速報値のため）",
   "rules": "ai_sources v3（2026-10-09: gemini 単独表記・豆包・その他のAIを追加、OpenAIのメール配信を除外）",
@@ -8876,5 +8876,16 @@
   "perplexity": 4,
   "doubao": 5,
   "other_ai": 6
+ },
+ "2026-12-16": {
+  "chatgpt": 1196,
+  "gemini": 25,
+  "copilot": 3,
+  "grok": 0,
+  "deepseek": 0,
+  "claude": 0,
+  "perplexity": 3,
+  "doubao": 2,
+  "other_ai": 2
  }
 }
