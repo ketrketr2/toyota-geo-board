@@ -1,44 +1,6 @@
-2026-12-17 live実行が失敗しました
-期待252件 / 取得118件 / 面別 {'chatgpt': 0, 'aio': 55, 'aimode': 63, 'gemini': 0}
-実費 {'usd': 0.362, 'calls': 118}
+2026-12-18 スナップショット健全性チェック: 異常（本番に出しません）
+  - 引用の69%が単一ホスト(google.com)に集中（上限35%）。リダイレクト解決漏れなど分類の破綻が疑われる
+  - 中継URLの引用元が未解決のまま570件(68%)残っている（引用元が中継ドメインのままになっている）
+  検査値: {'citations': 833, 'top_host': {'host': 'google.com', 'share': 0.6879}, 'unresolved_redirects': {'count': 570, 'share': 0.6843}, 'classified_share': 0.096, 'history_days': 14, 'earned_citation_vs_median': {'now': 83.2, 'median': 70.39}, 'owned_citation_vs_median': {'now': 9.38, 'median': 14.96}, 'citations_vs_median': {'now': 833, 'median': 927.0}}
 
-p140/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p130/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p100/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p100/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p130/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p140/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p099/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p099/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p061/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p061/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p123/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p105/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p123/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p105/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p074/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p074/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p032/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p032/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p020/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p020/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p136/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p136/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p127/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p127/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p125/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p125/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p119/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p119/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p134/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p134/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p096/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p096/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p114/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p032/aio run0: RuntimeError: 40101 Internal SE Server Error.
-p114/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p062/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p061/aio run0: RuntimeError: 40101 Internal SE Server Error.
-p062/gemini run0: RuntimeError: 40501 Invalid Field: 'model_name'.
-p136/aio run0: RuntimeError: 40101 Internal SE Server Error.
-p129/chatgpt run0: RuntimeError: 40501 Invalid Field: 'model_name'.
+ボードは直前の正常な日のデータを表示し続けます。原因を直してから Actions → daily.yml → Run workflow で再実行してください。
