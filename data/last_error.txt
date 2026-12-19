@@ -1,6 +1,6 @@
-2026-12-18 スナップショット健全性チェック: 異常（本番に出しません）
-  - 引用の69%が単一ホスト(google.com)に集中（上限35%）。リダイレクト解決漏れなど分類の破綻が疑われる
-  - 中継URLの引用元が未解決のまま566件(68%)残っている（引用元が中継ドメインのままになっている）
-  検査値: {'citations': 830, 'top_host': {'host': 'google.com', 'share': 0.6892}, 'unresolved_redirects': {'count': 566, 'share': 0.6819}, 'classified_share': 0.0892, 'history_days': 14, 'earned_citation_vs_median': {'now': 72.65, 'median': 70.39}, 'owned_citation_vs_median': {'now': 6.25, 'median': 14.96}, 'citations_vs_median': {'now': 830, 'median': 927.0}}
+2026-12-19 スナップショット健全性チェック: 異常（本番に出しません）
+  - 引用の50%が単一ホスト(google.com)に集中（上限35%）。リダイレクト解決漏れなど分類の破綻が疑われる
+  - 中継URLの引用元が未解決のまま391件(50%)残っている（引用元が中継ドメインのままになっている）
+  検査値: {'citations': 786, 'top_host': {'host': 'google.com', 'share': 0.4975}, 'unresolved_redirects': {'count': 391, 'share': 0.4975}, 'classified_share': 0.1489, 'history_days': 14, 'earned_citation_vs_median': {'now': 69.51, 'median': 70.39}, 'owned_citation_vs_median': {'now': 9.47, 'median': 14.96}, 'citations_vs_median': {'now': 786, 'median': 927.0}}
 
 ボードは直前の正常な日のデータを表示し続けます。原因を直してから Actions → daily.yml → Run workflow で再実行してください。
